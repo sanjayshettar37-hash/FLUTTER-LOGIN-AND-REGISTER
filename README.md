@@ -8,7 +8,9 @@ Database: Default Django DB (SQLite unless configured otherwise)
 Authentication: Token-based (Django REST Framework Token Authentication)
 📸 Screenshots
 LINK1
-Place your https://github.com/sanjayshettar37-hash/FLUTTER-LOGIN-AND-REGISTER/blob/main/image1.png?raw=true.png and https://github.com/sanjayshettar37-hash/FLUTTER-LOGIN-AND-REGISTER/blob/main/image%202.png?raw=true.png screenshots in the same folder as this README so they render correctly.
+Place your <img width="1014" height="620" alt="image1" src="https://github.com/user-attachments/assets/2170f9cb-f148-451d-a744-5e16e430d5b3" />
+and<img width="961" height="606" alt="image 2" src="https://github.com/user-attachments/assets/4629b9f0-bd23-4e3e-b1e0-696c9a1cca01" />
+screenshots in the same folder as this README so they render correctly.
 
 ✨ Features
 User Registration: Create a new account with email and password
